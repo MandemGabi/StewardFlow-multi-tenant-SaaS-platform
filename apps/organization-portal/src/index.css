@@ -1,0 +1,6 @@
+@import "@stewardflow/ui/globals.css";
+
+/* Explicit source so Tailwind always scans the shared component library,
+   even if Vite's module-graph auto-detection ever misses a workspace
+   package (e.g. a component imported only conditionally). */
+@source "../../../packages/ui/src";
